@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# 作品上传演示素材（不提交）
+demo/
+make_demo_images.py
