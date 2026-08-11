@@ -1,0 +1,14 @@
+{
+  "ollama": {
+    "base_url": "http://127.0.0.1:51143",
+    "embed_model": "bge-m3",
+    "chat_model": "qwen3:8b"
+  },
+  "qdrant": {
+    "url": "http://127.0.0.1:56333",
+    "collection": "rag-kb"
+  },
+  "chunk_size": 500,
+  "chunk_overlap": 50,
+  "top_k": 5
+}
